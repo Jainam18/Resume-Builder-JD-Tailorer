@@ -301,7 +301,6 @@ Approve the diff. Generate the tailored files.
 
 ```
 Before generating:
-- Keep the Deloitte churn bullet but shorten it by one line.
 - Do not drop the Kaggle project — promote it above Project B.
 - Skills: add "Airflow" only if it appears in my Deloitte bullets (it should).
 ```
